@@ -98,7 +98,7 @@ Ustanovenie § 18 je zrušovacím ustanovením. V bode 1 zrušuje zákon Slovens
 
 V bode 2 zrušuje čl. III zákona Národnej rady Slovenskej republiky č. 74/1995 Z. z., ktorým sa menil a dopĺňal zákon Slovenskej národnej rady č. 347/1990 Zb. o organizácii ministerstiev a ostatných ústredných orgánov štátnej správy Slovenskej republiky. Ide o zrušenie jednotlivého článku novelizačného predpisu; zrušovacie ustanovenie neuvádza jeho obsah, z jeho zaradenia však vyplýva, že zákonodarca ho považoval za nezlučiteľný s novou úpravou alebo za nadbytočný.
 
-Ustanovenie má jednorazovú derogačnú povahu — jeho účinky nastali dňom účinnosti zákona a v súčasnosti slúži najmä na určenie, ktoré predpisy boli novou úpravou nahradené. Pri výklade starších dokumentov či interných predpisov, ktoré odkazujú na zrušený zákon o štátnej kontrole, treba tieto odkazy chápať ako odkazy na zodpovedajúce ustanovenia zákona č. 10/1996 Z. z.
+Ustanovenie má jednorazovú derogačnú povahu — jeho účinky nastali dňom účinnosti zákona a v súčasnosti slúži najmä na určenie, ktoré predpisy boli novou úpravou nahradené. Pri výklade starších dokumentov či interných predpisov, ktoré odkazujú na zrušený zákon o štátnej kontrole, treba zohľadniť, že úpravu kontroly v štátnej správe od účinnosti zákona č. 10/1996 Z. z. obsahuje tento zákon (pokiaľ osobitný predpis neustanovuje inak, § 6 ods. 3).
 
 ### § 19 — Účinnosť
 
@@ -106,6 +106,6 @@ Ustanovenie má jednorazovú derogačnú povahu — jeho účinky nastali dňom 
 
 > Tento zákon nadobúda účinnosť dňom vyhlásenia.
 
-Ustanovenie § 19 určuje, že zákon nadobúda účinnosť dňom vyhlásenia v Zbierke zákonov. Ide o skrátenú legisvakanciu, pri ktorej platnosť a účinnosť nastávajú súčasne. Od tohto dňa sa nová úprava uplatňuje na všetky kontroly začaté po nadobudnutí účinnosti, kým kontroly a konania o poriadkovej pokute začaté skôr sa dokončia podľa § 17 podľa doterajších predpisov.
+Ustanovenie § 19 určuje, že zákon nadobúda účinnosť dňom vyhlásenia v Zbierke zákonov. Zákon teda nemal legisvakančnú lehotu – platnosť a účinnosť nastali v ten istý deň. Od tohto dňa sa nová úprava uplatňuje na všetky kontroly začaté po nadobudnutí účinnosti, kým kontroly a konania o poriadkovej pokute začaté skôr sa dokončia podľa § 17 podľa doterajších predpisov.
 
 Komentár vychádza zo znenia zákona v podobe, ktorú zákon nadobudol postupnými zmenami; konsolidované znenie, ku ktorému sa výklad vzťahuje, je účinné od 1. 1. 2026.
